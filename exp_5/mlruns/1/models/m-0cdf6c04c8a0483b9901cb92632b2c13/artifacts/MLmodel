@@ -1,0 +1,23 @@
+artifact_path: file:D:/AIML Dept College Works/ML Ops/exp_5/mlruns/1/models/m-0cdf6c04c8a0483b9901cb92632b2c13/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.7
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+mlflow_version: 3.19.0
+model_id: m-0cdf6c04c8a0483b9901cb92632b2c13
+model_size_bytes: 11168
+model_uuid: m-0cdf6c04c8a0483b9901cb92632b2c13
+prompts: null
+run_id: 675b1ea71c2d4e26b28b2cb207e9b1df
+utc_time_created: '2026-12-22 15:29:51.346072'
